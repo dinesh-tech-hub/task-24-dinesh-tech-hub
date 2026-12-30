@@ -168,23 +168,46 @@
 //=====================
 //2nd program
 
-import React from "react";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+// import React from "react";
+// import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-import Home from './Module2/Two/Home';
-import Contact from './Module2/Two/Contact';
-import About from './Module2/Two/About';
+// import Home from './Module2/Two/Home';
+// import Contact from './Module2/Two/Contact';
+// import About from './Module2/Two/About';
+
+// function App() {
+//     return(
+//         <BrowserRouter>
+//         <Routes>
+//             <Route path="/" element= {<Home />} />
+//             <Route path="/about" element= {<About />} />
+//             <Route path="/contact" element= {<Contact />} />
+//         </Routes>
+//         </BrowserRouter>
+//     )
+// }
+
+// export default App
+
+
+
+
+//===================
+//3rd program
+
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Home from './Module2/Three/Home'
+import Student from './Module2/Three/Student'
 
 function App() {
-    return(
-        <BrowserRouter>
-        <Routes>
-            <Route path="/" element= {<Home />} />
-            <Route path="/about" element= {<About />} />
-            <Route path="/contact" element= {<Contact />} />
-        </Routes>
-        </BrowserRouter>
-    )
+  return (
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/student/:id" element={<Student />} />
+      </Routes>
+    </BrowserRouter>
+  );
 }
 
-export default App
+export default App;
